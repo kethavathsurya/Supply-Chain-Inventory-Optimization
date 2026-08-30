@@ -1,0 +1,6 @@
+supplier_id,supplier_name,region,avg_lead_time_days,lead_time_std_days,on_time_rate,contact_email
+SUP001,Apex Logistics Co.,North,7,1,0.95,orders@apexlogistics.com
+SUP002,BlueLine Distributors,South,14,5,0.72,supply@bluelinedist.com
+SUP003,Coastal Supply Partners,West,10,2,0.88,info@coastalsupply.com
+SUP004,DeltaSource International,East,21,7,0.61,procurement@deltasource.com
+SUP005,Eastfield Wholesale,Central,5,1,0.97,orders@eastfieldwholesale.com

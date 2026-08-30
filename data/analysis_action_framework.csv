@@ -1,0 +1,21 @@
+sku_id,product_name,health_status,abc_class,stockout_rate,inv_turnover,reorder_point,avg_units_on_hand,reorder_needed,recommendation,priority
+SKU014,Mechanical Keyboard,Stockout Risk,A,35.4,7.58,65.0,100.53125,False,URGENT: Raise safety stock + review reorder point,HIGH
+SKU001,Bluetooth Headphones Pro,Stockout Risk,A,26.0,16.54,104.0,149.66666666666666,False,URGENT: Raise safety stock + review reorder point,HIGH
+SKU009,External SSD 1TB,Stockout Risk,A,26.0,17.19,91.0,56.958333333333336,True,URGENT: Raise safety stock + review reorder point,HIGH
+SKU008,Webcam HD 1080p,Stockout Risk,A,25.0,20.47,104.0,76.625,True,URGENT: Raise safety stock + review reorder point,HIGH
+SKU002,USB-C Charging Hub,Healthy,A,0.0,10.6,267.0,361.03125,False,MONITOR: Monthly review sufficient,LOW
+SKU003,Wireless Keyboard Elite,Healthy,A,0.0,13.37,128.0,148.79166666666666,False,MONITOR: Monthly review sufficient,LOW
+SKU004,Ergonomic Mouse,Healthy,A,0.0,9.07,169.0,515.0104166666666,False,MONITOR: Monthly review sufficient,LOW
+SKU006,Laptop Sleeve 15-inch,Healthy,B,0.0,4.88,83.0,623.8333333333334,False,MONITOR: Monthly review sufficient,LOW
+SKU007,HDMI Cable 2m,Healthy,B,0.0,5.56,201.0,1264.65625,False,MONITOR: Monthly review sufficient,LOW
+SKU011,Portable Power Bank,Healthy,A,0.0,10.67,111.0,272.6041666666667,False,MONITOR: Monthly review sufficient,LOW
+SKU012,Screen Cleaning Kit,Healthy,B,0.0,5.43,167.0,980.96875,False,MONITOR: Monthly review sufficient,LOW
+SKU015,Gaming Headset,Healthy,A,0.0,10.71,56.0,123.19791666666667,False,MONITOR: Monthly review sufficient,LOW
+SKU016,Smart Surge Protector,Healthy,A,0.0,8.21,108.0,251.38541666666666,False,MONITOR: Monthly review sufficient,LOW
+SKU018,Laptop Stand Aluminum,Healthy,A,0.0,6.5,81.0,175.85416666666666,False,MONITOR: Monthly review sufficient,LOW
+SKU019,Wireless Mouse Compact,Healthy,A,0.0,9.86,92.0,348.2708333333333,False,MONITOR: Monthly review sufficient,LOW
+SKU020,Type-C to HDMI Adapter,Healthy,A,0.0,6.14,401.0,695.3125,False,MONITOR: Monthly review sufficient,LOW
+SKU005,Monitor Stand Adjustable,Overstocked,C,0.0,2.81,153.0,439.46875,False,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU010,Desk Lamp LED,Overstocked,C,0.0,3.12,233.0,575.75,False,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU013,Cable Management Box,Overstocked,B,0.0,2.76,61.0,915.0416666666666,False,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU017,Desk Organizer Set,Overstocked,C,0.0,2.62,220.0,606.6666666666666,False,ACTION: Hold purchases + run promotional demand review,MEDIUM

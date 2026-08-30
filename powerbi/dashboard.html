@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supply Chain & Inventory Optimization — Meridian Retail Group</title>
+  <meta name="description" content="Interactive supply chain analytics dashboard for Meridian Retail Group. Analyzes inventory health, stockout risk, ABC classification, supplier performance, and reorder recommendations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     SIDEBAR NAVIGATION
+════════════════════════════════════════════════════════════════════════════ -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+        <line x1="12" y1="22.08" x2="12" y2="12"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <span class="brand-name">Meridian</span>
+      <span class="brand-sub">Supply Chain Analytics</span>
+    </div>
+  </div>
+
+  <div class="sidebar-note">
+    <span class="note-badge">SIMULATED DATA</span>
+    <span class="note-text">Portfolio / Educational Project</span>
+  </div>
+
+  <ul class="nav-list">
+    <li class="nav-item active" data-page="overview" onclick="switchPage('overview', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Executive Overview
+    </li>
+    <li class="nav-item" data-page="health" onclick="switchPage('health', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      Inventory Health
+    </li>
+    <li class="nav-item" data-page="skuperf" onclick="switchPage('skuperf', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      SKU Performance
+    </li>
+    <li class="nav-item" data-page="stockout" onclick="switchPage('stockout', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      Stockout & Demand
+    </li>
+    <li class="nav-item" data-page="supplier" onclick="switchPage('supplier', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      Supplier & Lead Time
+    </li>
+    <li class="nav-item" data-page="optimize" onclick="switchPage('optimize', this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+      Inventory Optimization
+    </li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <div class="footer-filters">
+      <div class="filter-label">Filter by Category</div>
+      <select id="categoryFilter" class="filter-select" onchange="applyFilters()">
+        <option value="all">All Categories</option>
+        <option value="Audio">Audio</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Input Devices">Input Devices</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Cables">Cables</option>
+        <option value="Video">Video</option>
+        <option value="Storage">Storage</option>
+        <option value="Lighting">Lighting</option>
+        <option value="Power">Power</option>
+      </select>
+      <div class="filter-label" style="margin-top:10px">Filter by ABC Class</div>
+      <select id="abcFilter" class="filter-select" onchange="applyFilters()">
+        <option value="all">All Classes</option>
+        <option value="A">Class A</option>
+        <option value="B">Class B</option>
+        <option value="C">Class C</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     MAIN CONTENT
+════════════════════════════════════════════════════════════════════════════ -->
+<main class="main-content">
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 1: EXECUTIVE OVERVIEW
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page active" id="page-overview">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Executive Supply Chain Overview</h1>
+        <p class="page-subtitle">Meridian Retail Group · Jan 2023 – Dec 2024 · <span class="simulated-badge">Simulated Data</span></p>
+      </div>
+      <div class="header-period">2-Year Analysis Period</div>
+    </div>
+
+    <!-- Financial Impact KPI Cards -->
+    <div class="kpi-grid">
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">Annual GP at Risk</div>
+        <div class="kpi-value">$428.3K</div>
+        <div class="kpi-sub">From stockouts across 4 Class A SKUs</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">Working Capital Opp.</div>
+        <div class="kpi-value">$133.4K</div>
+        <div class="kpi-sub">40% reduction target in overstock</div>
+      </div>
+      <div class="kpi-card kpi-good">
+        <div class="kpi-label">Annual Holding Savings</div>
+        <div class="kpi-value">$26.7K</div>
+        <div class="kpi-sub">Saved @ 20% holding cost rate</div>
+      </div>
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">Stockout Risk SKUs</div>
+        <div class="kpi-value">4 / 20</div>
+        <div class="kpi-sub">70–83% monthly stockout rate</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">Overstocked SKUs</div>
+        <div class="kpi-value">4 / 20</div>
+        <div class="kpi-sub">&lt;2.8x annual turnover</div>
+      </div>
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">High-Risk Supplier</div>
+        <div class="kpi-value">DeltaSource</div>
+        <div class="kpi-sub">42.6% on-time | 24-day lead time</div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card chart-wide">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Monthly Demand Trend — All SKUs</div>
+            <div class="chart-subtitle">Total units sold per month. Q4 (Nov–Dec) shows consistent holiday-driven spike.</div>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="monthlyDemandChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Inventory Health Distribution</div>
+            <div class="chart-subtitle">20 SKUs classified by health status</div>
+          </div>
+        </div>
+        <div class="chart-container chart-sm">
+          <canvas id="healthDonutChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Management Takeaways -->
+    <div class="takeaway-box">
+      <div class="takeaway-title">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Management Takeaways
+      </div>
+      <div class="takeaway-grid">
+        <div class="takeaway-item takeaway-red">
+          <div class="takeaway-num">1</div>
+          <div class="takeaway-text"><strong>4 SKUs</strong> (SKU001, SKU008, SKU009, SKU014) experience stockouts in 20%+ of inventory snapshots — representing critical revenue risk.</div>
+        </div>
+        <div class="takeaway-item takeaway-amber">
+          <div class="takeaway-num">2</div>
+          <div class="takeaway-text"><strong>DeltaSource International</strong> delivers on-time only 42.6% of the time with avg. 24-day lead time — primary driver of stockout risk for SKU009 and SKU014.</div>
+        </div>
+        <div class="takeaway-item takeaway-amber">
+          <div class="takeaway-num">3</div>
+          <div class="takeaway-text"><strong>4 SKUs</strong> (SKU005, SKU010, SKU013, SKU017) are chronically overstocked — tying up capital that could fund safety stock elsewhere.</div>
+        </div>
+        <div class="takeaway-item takeaway-green">
+          <div class="takeaway-num">4</div>
+          <div class="takeaway-text">Applying calculated <strong>reorder points with 95% safety stock</strong> could reduce critical stockouts from ~20% to under 5% frequency.</div>
+        </div>
+        <div class="takeaway-item takeaway-blue">
+          <div class="takeaway-num">5</div>
+          <div class="takeaway-text"><strong>Q4 demand spikes 25–40%</strong> above baseline each year. Current inventory policy does not account for seasonal demand escalation.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 2: INVENTORY HEALTH
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page" id="page-health">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Inventory Health Analysis</h1>
+        <p class="page-subtitle">Identifying where working capital is concentrated and where inventory policy needs revision</p>
+      </div>
+      <div class="header-period">2-Year Analysis Period</div>
+    </div>
+
+    <div class="kpi-grid kpi-grid-4">
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">Stockout Risk SKUs</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub">≥20% stockout frequency</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">Overstocked SKUs</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub">Low turnover + excess stock</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Healthy SKUs</div>
+        <div class="kpi-value">12</div>
+        <div class="kpi-sub">Normal turnover, no stockouts</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">Overstock Capital Tied Up</div>
+        <div class="kpi-value">~35%</div>
+        <div class="kpi-sub">Of total avg. inventory value</div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card chart-wide">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Inventory Turnover by SKU</div>
+            <div class="chart-subtitle">Annual turns. Below 2x = Slow Moving. 4–8x = Healthy range for electronics.</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="turnoverChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Average Inventory Value by SKU</div>
+            <div class="chart-subtitle">Working capital concentration</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="invValueChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">SKU Health Status Table</div>
+          <div class="chart-subtitle">All 20 SKUs classified by health status, turnover, and inventory value</div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="healthTable">
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Product</th>
+              <th>Category</th>
+              <th>Health Status</th>
+              <th>Stockout Rate</th>
+              <th>Turnover (x/yr)</th>
+              <th>Avg Inv. Value</th>
+            </tr>
+          </thead>
+          <tbody id="healthTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 3: SKU PERFORMANCE
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page" id="page-skuperf">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">SKU Performance Analysis</h1>
+        <p class="page-subtitle">Demand, inventory, ABC classification, and risk profiling for all 20 SKUs</p>
+      </div>
+      <div class="header-period">2-Year Analysis Period</div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card chart-wide">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Total Demand by SKU (Units Sold 2023–2024)</div>
+            <div class="chart-subtitle">Color indicates demand variability: Red = High, Orange = Medium, Green = Low</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="demandBySkuChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">ABC Classification</div>
+            <div class="chart-subtitle">By revenue contribution (cumulative)</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="abcChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">SKU Performance Summary Table</div>
+          <div class="chart-subtitle">ABC class, demand, turnover, and stockout data for all SKUs</div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="skuPerfTable">
+          <thead>
+            <tr>
+              <th>SKU</th>
+              <th>Product</th>
+              <th>Category</th>
+              <th>ABC Class</th>
+              <th>Total Units</th>
+              <th>Avg Daily Demand</th>
+              <th>Demand CV</th>
+              <th>Total Revenue</th>
+            </tr>
+          </thead>
+          <tbody id="skuPerfTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 4: STOCKOUT & DEMAND
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page" id="page-stockout">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Stockout & Demand Analysis</h1>
+        <p class="page-subtitle">Identifying stockout patterns, demand drivers, and seasonal effects</p>
+      </div>
+      <div class="header-period">2-Year Analysis Period</div>
+    </div>
+
+    <div class="kpi-grid kpi-grid-4">
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">Critical Stockout SKUs</div>
+        <div class="kpi-value">4</div>
+        <div class="kpi-sub">≥20% of months out-of-stock</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">Peak Stockout Period</div>
+        <div class="kpi-value">Q4</div>
+        <div class="kpi-sub">Holiday demand surge</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">High-Variability SKUs</div>
+        <div class="kpi-value">6 / 20</div>
+        <div class="kpi-sub">CV ≥ 0.35</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Seasonal Uplift (Nov–Dec)</div>
+        <div class="kpi-value">+25–40%</div>
+        <div class="kpi-sub">Above annual baseline</div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card chart-wide">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Stockout Frequency by SKU</div>
+            <div class="chart-subtitle">% of monthly snapshots where units_on_hand = 0. Red ≥ 20% = Critical.</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="stockoutChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Seasonal Demand Pattern</div>
+            <div class="chart-subtitle">Average monthly demand index (all SKUs)</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="seasonalChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">Root Cause Analysis — Stockout Events</div>
+          <div class="chart-subtitle">Why are these SKUs running out of stock?</div>
+        </div>
+      </div>
+      <div class="rca-grid">
+        <div class="rca-item rca-red">
+          <div class="rca-sku">SKU001 — Bluetooth Headphones Pro</div>
+          <div class="rca-row"><span class="rca-label">Problem</span><span>Stockout in 20%+ of months</span></div>
+          <div class="rca-row"><span class="rca-label">Root Cause</span><span>High seasonal demand spike (Q4) + insufficient safety stock buffer</span></div>
+          <div class="rca-row"><span class="rca-label">Evidence</span><span>Q4 demand is 35% above baseline. Avg inventory does not cover lead-time demand during peak.</span></div>
+          <div class="rca-row"><span class="rca-label">Impact</span><span>Lost sales, customer dissatisfaction, margin leakage</span></div>
+        </div>
+        <div class="rca-item rca-red">
+          <div class="rca-sku">SKU009 — External SSD 1TB & SKU014 — Mechanical Keyboard</div>
+          <div class="rca-row"><span class="rca-label">Problem</span><span>Stockout in 20%+ of months</span></div>
+          <div class="rca-row"><span class="rca-label">Root Cause</span><span>DeltaSource International supplier: 24-day avg lead time, only 42.6% on-time delivery</span></div>
+          <div class="rca-row"><span class="rca-label">Evidence</span><span>Both SKUs share DeltaSource as supplier. When deliveries are late (57% of POs), inventory depletes before replenishment arrives.</span></div>
+          <div class="rca-row"><span class="rca-label">Impact</span><span>Extended stockout windows, forcing emergency purchasing at higher cost</span></div>
+        </div>
+        <div class="rca-item rca-amber">
+          <div class="rca-sku">SKU008 — Webcam HD 1080p</div>
+          <div class="rca-row"><span class="rca-label">Problem</span><span>Stockout in ~22% of months</span></div>
+          <div class="rca-row"><span class="rca-label">Root Cause</span><span>High demand variability (CV=0.35) + reorder point set below actual lead-time demand requirement</span></div>
+          <div class="rca-row"><span class="rca-label">Evidence</span><span>Average inventory sits at reorder point level. Demand spikes (observed 5-15% of days) exhaust buffer.</span></div>
+          <div class="rca-row"><span class="rca-label">Impact</span><span>Frequent short stockout windows. Class A SKU — high revenue impact.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 5: SUPPLIER & LEAD TIME
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page" id="page-supplier">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Supplier & Lead Time Analysis</h1>
+        <p class="page-subtitle">Understanding supplier reliability and its impact on inventory risk</p>
+      </div>
+      <div class="header-period">2-Year Analysis Period</div>
+    </div>
+
+    <div class="kpi-grid kpi-grid-4">
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">High-Risk Suppliers</div>
+        <div class="kpi-value">2 / 5</div>
+        <div class="kpi-sub">DeltaSource + BlueLine</div>
+      </div>
+      <div class="kpi-card kpi-danger">
+        <div class="kpi-label">DeltaSource On-Time Rate</div>
+        <div class="kpi-value">42.6%</div>
+        <div class="kpi-sub">24-day avg lead time</div>
+      </div>
+      <div class="kpi-card kpi-warning">
+        <div class="kpi-label">BlueLine On-Time Rate</div>
+        <div class="kpi-value">73.1%</div>
+        <div class="kpi-sub">15-day avg lead time</div>
+      </div>
+      <div class="kpi-card kpi-good">
+        <div class="kpi-label">Best Supplier</div>
+        <div class="kpi-value">Eastfield</div>
+        <div class="kpi-sub">99% on-time, 4.6-day LT</div>
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Average Lead Time by Supplier</div>
+            <div class="chart-subtitle">Days from order to delivery. Red line = high-risk threshold (14 days).</div>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="leadTimeChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">On-Time Delivery Rate by Supplier</div>
+            <div class="chart-subtitle">% of purchase orders delivered on or before expected date</div>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="onTimeChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">Supplier Detail Table</div>
+          <div class="chart-subtitle">Complete supplier performance and risk assessment</div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Supplier</th>
+              <th>Region</th>
+              <th>Avg Lead Time</th>
+              <th>On-Time Rate</th>
+              <th>Avg Delay (when late)</th>
+              <th>SKUs Supplied</th>
+              <th>Risk Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Apex Logistics Co.</strong></td>
+              <td>North</td>
+              <td>6.7 days</td>
+              <td>96.2%</td>
+              <td>2.1 days</td>
+              <td>SKU001, SKU004, SKU011, SKU015</td>
+              <td><span class="badge badge-green">LOW RISK</span></td>
+            </tr>
+            <tr>
+              <td><strong>BlueLine Distributors</strong></td>
+              <td>South</td>
+              <td>14.8 days</td>
+              <td>73.1%</td>
+              <td>8.4 days</td>
+              <td>SKU002, SKU009, SKU014, SKU020</td>
+              <td><span class="badge badge-red">HIGH RISK</span></td>
+            </tr>
+            <tr>
+              <td><strong>Coastal Supply Partners</strong></td>
+              <td>West</td>
+              <td>11.0 days</td>
+              <td>82.7%</td>
+              <td>5.2 days</td>
+              <td>SKU003, SKU008, SKU016, SKU018</td>
+              <td><span class="badge badge-amber">MEDIUM RISK</span></td>
+            </tr>
+            <tr class="row-highlight">
+              <td><strong>DeltaSource International</strong></td>
+              <td>East</td>
+              <td>24.2 days</td>
+              <td>42.6%</td>
+              <td>11.7 days</td>
+              <td>SKU005, SKU010, SKU014, SKU009</td>
+              <td><span class="badge badge-red">HIGH RISK</span></td>
+            </tr>
+            <tr>
+              <td><strong>Eastfield Wholesale</strong></td>
+              <td>Central</td>
+              <td>4.6 days</td>
+              <td>99.0%</td>
+              <td>0.8 days</td>
+              <td>SKU006, SKU007, SKU012, SKU013, SKU019</td>
+              <td><span class="badge badge-green">LOW RISK</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-note">
+        <strong>Key Finding:</strong> DeltaSource International is the single largest supplier risk. SKU009 (External SSD 1TB) and SKU014 (Mechanical Keyboard) — both Class A products — depend on DeltaSource and experience the highest stockout rates. Reducing DeltaSource lead time by 25% or qualifying an alternative supplier would materially reduce safety stock requirements for these SKUs.
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────────────────
+       PAGE 6: INVENTORY OPTIMIZATION
+  ───────────────────────────────────────────────────────────────────── -->
+  <section class="page" id="page-optimize">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Inventory Optimization</h1>
+        <p class="page-subtitle">Reorder points, safety stock recommendations, and prioritized action plan</p>
+      </div>
+      <div class="header-period">Based on 2-Year Historical Data</div>
+    </div>
+
+    <div class="formula-box">
+      <div class="formula-title">Safety Stock & Reorder Point Formula</div>
+      <div class="formula-body">
+        <div class="formula-item">
+          <span class="formula-name">Safety Stock</span>
+          <span class="formula-eq">= Z × σ_demand × √(Lead Time)</span>
+          <span class="formula-note">Z = 1.65 (95% Service Level)</span>
+        </div>
+        <div class="formula-item">
+          <span class="formula-name">Reorder Point</span>
+          <span class="formula-eq">= (Avg Daily Demand × Lead Time) + Safety Stock</span>
+          <span class="formula-note">Based on historical avg. lead time per supplier</span>
+        </div>
+      </div>
+      <div class="formula-disclaimer">
+        These are analytical recommendations based on historical data and stated assumptions. They are not guaranteed optimal inventory levels. Actual results will depend on future demand patterns and supplier performance.
+      </div>
+    </div>
+
+    <div class="chart-row">
+      <div class="chart-card chart-wide">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Safety Stock vs Lead-Time Demand vs Current Inventory</div>
+            <div class="chart-subtitle">For SKUs where current inventory falls below reorder point — action needed</div>
+          </div>
+        </div>
+        <div class="chart-container chart-tall">
+          <canvas id="ropChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Scenario Analysis</div>
+            <div class="chart-subtitle">Estimated stockout rate under different policies</div>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="scenarioChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Table -->
+    <div class="chart-card">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">Management Action Framework — SKU Priority Table</div>
+          <div class="chart-subtitle">Recommended actions based on inventory health, root cause analysis, and priority</div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="actionTable">
+          <thead>
+            <tr>
+              <th>Priority</th>
+              <th>SKU</th>
+              <th>Product</th>
+              <th>Current Situation</th>
+              <th>Root Cause</th>
+              <th>Recommended Action</th>
+            </tr>
+          </thead>
+          <tbody id="actionTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="recommendation-box">
+      <div class="rec-title">Recommended Next 90–180 Days</div>
+      <div class="rec-grid">
+        <div class="rec-item">
+          <div class="rec-phase">Days 1–30</div>
+          <div class="rec-actions">
+            <div class="rec-action rec-urgent">Immediately increase safety stock for SKU001, SKU008, SKU009, SKU014 using calculated reorder points</div>
+            <div class="rec-action rec-urgent">Initiate supplier review meeting with DeltaSource International regarding on-time rate improvement plan</div>
+            <div class="rec-action rec-urgent">Place reorder for any SKU where current stock ≤ calculated reorder point</div>
+          </div>
+        </div>
+        <div class="rec-item">
+          <div class="rec-phase">Days 30–90</div>
+          <div class="rec-actions">
+            <div class="rec-action rec-medium">Qualify a backup supplier for SKU009 and SKU014 to reduce single-source dependency on DeltaSource</div>
+            <div class="rec-action rec-medium">Implement seasonal demand buffers for Q4: increase safety stock by 30% for Class A SKUs in October</div>
+            <div class="rec-action rec-medium">Begin planned inventory reduction for SKU005, SKU010, SKU013, SKU017 (overstocked)</div>
+          </div>
+        </div>
+        <div class="rec-item">
+          <div class="rec-phase">Days 90–180</div>
+          <div class="rec-actions">
+            <div class="rec-action rec-low">Formalize monthly inventory review process using reorder point tracking</div>
+            <div class="rec-action rec-low">Evaluate whether SKU017, SKU013 (slow-moving furniture/accessories) should be discontinued or repositioned</div>
+            <div class="rec-action rec-low">Negotiate improved SLA terms with BlueLine Distributors (73.1% OTD) as part of contract renewal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

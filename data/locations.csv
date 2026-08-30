@@ -1,0 +1,5 @@
+location_id,location_name,region,capacity_units
+LOC001,Chicago Warehouse,Midwest,50000
+LOC002,Dallas Distribution,South,40000
+LOC003,Seattle Hub,West,35000
+LOC004,Miami Fulfillment,Southeast,30000

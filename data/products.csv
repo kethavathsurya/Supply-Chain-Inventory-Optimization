@@ -1,0 +1,21 @@
+sku_id,product_name,category,supplier_id,unit_cost,unit_price,reorder_quantity,abc_manual_label
+SKU001,Bluetooth Headphones Pro,Audio,SUP001,45.0,89.99,200,A
+SKU002,USB-C Charging Hub,Accessories,SUP002,22.5,44.99,300,A
+SKU003,Wireless Keyboard Elite,Input Devices,SUP003,38.0,74.99,150,A
+SKU004,Ergonomic Mouse,Input Devices,SUP001,15.0,29.99,400,B
+SKU005,Monitor Stand Adjustable,Furniture,SUP004,28.0,54.99,100,B
+SKU006,Laptop Sleeve 15-inch,Accessories,SUP005,12.0,24.99,500,B
+SKU007,HDMI Cable 2m,Cables,SUP005,4.5,9.99,1000,C
+SKU008,Webcam HD 1080p,Video,SUP003,55.0,109.99,100,A
+SKU009,External SSD 1TB,Storage,SUP002,80.0,159.99,80,A
+SKU010,Desk Lamp LED,Lighting,SUP004,18.0,34.99,250,C
+SKU011,Portable Power Bank,Power,SUP001,25.0,49.99,300,B
+SKU012,Screen Cleaning Kit,Accessories,SUP005,6.0,12.99,800,C
+SKU013,Cable Management Box,Accessories,SUP005,14.0,27.99,400,C
+SKU014,Mechanical Keyboard,Input Devices,SUP002,70.0,139.99,75,A
+SKU015,Gaming Headset,Audio,SUP001,52.0,99.99,150,A
+SKU016,Smart Surge Protector,Power,SUP003,32.0,59.99,200,B
+SKU017,Desk Organizer Set,Furniture,SUP004,16.0,29.99,300,C
+SKU018,Laptop Stand Aluminum,Furniture,SUP003,35.0,69.99,100,B
+SKU019,Wireless Mouse Compact,Input Devices,SUP005,18.0,34.99,350,B
+SKU020,Type-C to HDMI Adapter,Cables,SUP002,8.5,17.99,600,C

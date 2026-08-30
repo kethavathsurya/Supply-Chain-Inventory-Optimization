@@ -1,0 +1,6 @@
+supplier_id,supplier_name,total_orders,avg_lead_time,std_lead_time,on_time_orders,avg_delay_days,on_time_rate,cv_lead_time,risk_label
+SUP001,Apex Logistics Co.,80,6.7,2.2,77,0.3375,96.2,0.328,LOW RISK
+SUP002,BlueLine Distributors,78,14.8,6.4,57,2.2435897435897436,73.1,0.432,HIGH RISK
+SUP003,Coastal Supply Partners,81,11.0,3.9,67,1.345679012345679,82.7,0.355,MEDIUM RISK
+SUP004,DeltaSource International,61,24.2,8.6,26,4.524590163934426,42.6,0.355,HIGH RISK
+SUP005,Eastfield Wholesale,101,4.6,1.7,100,0.12871287128712872,99.0,0.37,LOW RISK

@@ -1,0 +1,21 @@
+sku_id,product_name,category,total_snapshots,stockout_months,avg_units_on_hand,avg_inv_value,max_inv_value,stockout_rate,annual_cogs,inv_turnover,days_of_inventory,health_status
+SKU001,Bluetooth Headphones Pro,Audio,96,25,149.66666666666666,6735.0,14670.0,26.0,111375.0,16.54,22.0,Stockout Risk
+SKU002,USB-C Charging Hub,Accessories,96,0,361.03125,8123.203125,12690.0,0.0,86096.25,10.6,34.0,Healthy
+SKU003,Wireless Keyboard Elite,Input Devices,96,0,148.79166666666666,5654.083333333333,8018.0,0.0,75601.0,13.37,27.0,Healthy
+SKU004,Ergonomic Mouse,Input Devices,96,0,515.0104166666666,7725.15625,11700.0,0.0,70095.0,9.07,40.0,Healthy
+SKU005,Monitor Stand Adjustable,Furniture,96,0,439.46875,12305.125,21756.0,0.0,34566.0,2.81,130.0,Overstocked
+SKU006,Laptop Sleeve 15-inch,Accessories,96,0,623.8333333333334,7486.0,11100.0,0.0,36540.0,4.88,75.0,Healthy
+SKU007,HDMI Cable 2m,Cables,96,0,1264.65625,5690.953125,7879.5,0.0,31664.25,5.56,66.0,Healthy
+SKU008,Webcam HD 1080p,Video,96,24,76.625,4214.375,8305.0,25.0,86267.5,20.47,18.0,Stockout Risk
+SKU009,External SSD 1TB,Storage,96,25,56.958333333333336,4556.666666666667,8960.0,26.0,78320.0,17.19,21.0,Stockout Risk
+SKU010,Desk Lamp LED,Lighting,96,0,575.75,10363.5,18504.0,0.0,32355.0,3.12,117.0,Overstocked
+SKU011,Portable Power Bank,Power,96,0,272.6041666666667,6815.104166666667,9825.0,0.0,72750.0,10.67,34.0,Healthy
+SKU012,Screen Cleaning Kit,Accessories,96,0,980.96875,5885.8125,8238.0,0.0,31944.0,5.43,67.0,Healthy
+SKU013,Cable Management Box,Accessories,96,0,915.0416666666666,12810.583333333334,21742.0,0.0,35343.0,2.76,132.0,Overstocked
+SKU014,Mechanical Keyboard,Input Devices,96,34,100.53125,7037.1875,16310.0,35.4,53340.0,7.58,48.0,Stockout Risk
+SKU015,Gaming Headset,Audio,96,0,123.19791666666667,6406.291666666667,8944.0,0.0,68588.0,10.71,34.0,Healthy
+SKU016,Smart Surge Protector,Power,96,0,251.38541666666666,8044.333333333333,11712.0,0.0,66032.0,8.21,44.0,Healthy
+SKU017,Desk Organizer Set,Furniture,96,0,606.6666666666666,9706.666666666666,16624.0,0.0,25464.0,2.62,139.0,Overstocked
+SKU018,Laptop Stand Aluminum,Furniture,96,0,175.85416666666666,6154.895833333333,8750.0,0.0,40022.5,6.5,56.0,Healthy
+SKU019,Wireless Mouse Compact,Input Devices,96,0,348.2708333333333,6268.875,8892.0,0.0,61812.0,9.86,37.0,Healthy
+SKU020,Type-C to HDMI Adapter,Cables,96,0,695.3125,5910.15625,8678.5,0.0,36299.25,6.14,59.0,Healthy

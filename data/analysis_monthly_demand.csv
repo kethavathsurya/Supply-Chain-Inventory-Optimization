@@ -1,0 +1,481 @@
+sku_id,product_name,year_month,month,monthly_units
+SKU001,Bluetooth Headphones Pro,2023-01,1,202
+SKU001,Bluetooth Headphones Pro,2023-02,2,112
+SKU001,Bluetooth Headphones Pro,2023-03,3,158
+SKU001,Bluetooth Headphones Pro,2023-04,4,122
+SKU001,Bluetooth Headphones Pro,2023-05,5,221
+SKU001,Bluetooth Headphones Pro,2023-06,6,152
+SKU001,Bluetooth Headphones Pro,2023-07,7,188
+SKU001,Bluetooth Headphones Pro,2023-08,8,188
+SKU001,Bluetooth Headphones Pro,2023-09,9,264
+SKU001,Bluetooth Headphones Pro,2023-10,10,262
+SKU001,Bluetooth Headphones Pro,2023-11,11,298
+SKU001,Bluetooth Headphones Pro,2023-12,12,317
+SKU001,Bluetooth Headphones Pro,2024-01,1,156
+SKU001,Bluetooth Headphones Pro,2024-02,2,128
+SKU001,Bluetooth Headphones Pro,2024-03,3,215
+SKU001,Bluetooth Headphones Pro,2024-04,4,222
+SKU001,Bluetooth Headphones Pro,2024-05,5,186
+SKU001,Bluetooth Headphones Pro,2024-06,6,182
+SKU001,Bluetooth Headphones Pro,2024-07,7,194
+SKU001,Bluetooth Headphones Pro,2024-08,8,177
+SKU001,Bluetooth Headphones Pro,2024-09,9,153
+SKU001,Bluetooth Headphones Pro,2024-10,10,230
+SKU001,Bluetooth Headphones Pro,2024-11,11,219
+SKU001,Bluetooth Headphones Pro,2024-12,12,404
+SKU002,USB-C Charging Hub,2023-01,1,307
+SKU002,USB-C Charging Hub,2023-02,2,250
+SKU002,USB-C Charging Hub,2023-03,3,227
+SKU002,USB-C Charging Hub,2023-04,4,309
+SKU002,USB-C Charging Hub,2023-05,5,363
+SKU002,USB-C Charging Hub,2023-06,6,270
+SKU002,USB-C Charging Hub,2023-07,7,270
+SKU002,USB-C Charging Hub,2023-08,8,336
+SKU002,USB-C Charging Hub,2023-09,9,389
+SKU002,USB-C Charging Hub,2023-10,10,309
+SKU002,USB-C Charging Hub,2023-11,11,374
+SKU002,USB-C Charging Hub,2023-12,12,489
+SKU002,USB-C Charging Hub,2024-01,1,299
+SKU002,USB-C Charging Hub,2024-02,2,226
+SKU002,USB-C Charging Hub,2024-03,3,326
+SKU002,USB-C Charging Hub,2024-04,4,298
+SKU002,USB-C Charging Hub,2024-05,5,262
+SKU002,USB-C Charging Hub,2024-06,6,249
+SKU002,USB-C Charging Hub,2024-07,7,222
+SKU002,USB-C Charging Hub,2024-08,8,260
+SKU002,USB-C Charging Hub,2024-09,9,309
+SKU002,USB-C Charging Hub,2024-10,10,393
+SKU002,USB-C Charging Hub,2024-11,11,334
+SKU002,USB-C Charging Hub,2024-12,12,582
+SKU003,Wireless Keyboard Elite,2023-01,1,143
+SKU003,Wireless Keyboard Elite,2023-02,2,96
+SKU003,Wireless Keyboard Elite,2023-03,3,137
+SKU003,Wireless Keyboard Elite,2023-04,4,124
+SKU003,Wireless Keyboard Elite,2023-05,5,198
+SKU003,Wireless Keyboard Elite,2023-06,6,115
+SKU003,Wireless Keyboard Elite,2023-07,7,158
+SKU003,Wireless Keyboard Elite,2023-08,8,113
+SKU003,Wireless Keyboard Elite,2023-09,9,174
+SKU003,Wireless Keyboard Elite,2023-10,10,179
+SKU003,Wireless Keyboard Elite,2023-11,11,270
+SKU003,Wireless Keyboard Elite,2023-12,12,255
+SKU003,Wireless Keyboard Elite,2024-01,1,135
+SKU003,Wireless Keyboard Elite,2024-02,2,126
+SKU003,Wireless Keyboard Elite,2024-03,3,150
+SKU003,Wireless Keyboard Elite,2024-04,4,175
+SKU003,Wireless Keyboard Elite,2024-05,5,211
+SKU003,Wireless Keyboard Elite,2024-06,6,139
+SKU003,Wireless Keyboard Elite,2024-07,7,139
+SKU003,Wireless Keyboard Elite,2024-08,8,134
+SKU003,Wireless Keyboard Elite,2024-09,9,168
+SKU003,Wireless Keyboard Elite,2024-10,10,119
+SKU003,Wireless Keyboard Elite,2024-11,11,216
+SKU003,Wireless Keyboard Elite,2024-12,12,305
+SKU004,Ergonomic Mouse,2023-01,1,350
+SKU004,Ergonomic Mouse,2023-02,2,173
+SKU004,Ergonomic Mouse,2023-03,3,350
+SKU004,Ergonomic Mouse,2023-04,4,284
+SKU004,Ergonomic Mouse,2023-05,5,456
+SKU004,Ergonomic Mouse,2023-06,6,426
+SKU004,Ergonomic Mouse,2023-07,7,318
+SKU004,Ergonomic Mouse,2023-08,8,441
+SKU004,Ergonomic Mouse,2023-09,9,431
+SKU004,Ergonomic Mouse,2023-10,10,456
+SKU004,Ergonomic Mouse,2023-11,11,521
+SKU004,Ergonomic Mouse,2023-12,12,559
+SKU004,Ergonomic Mouse,2024-01,1,238
+SKU004,Ergonomic Mouse,2024-02,2,303
+SKU004,Ergonomic Mouse,2024-03,3,391
+SKU004,Ergonomic Mouse,2024-04,4,385
+SKU004,Ergonomic Mouse,2024-05,5,444
+SKU004,Ergonomic Mouse,2024-06,6,299
+SKU004,Ergonomic Mouse,2024-07,7,320
+SKU004,Ergonomic Mouse,2024-08,8,490
+SKU004,Ergonomic Mouse,2024-09,9,350
+SKU004,Ergonomic Mouse,2024-10,10,344
+SKU004,Ergonomic Mouse,2024-11,11,277
+SKU004,Ergonomic Mouse,2024-12,12,740
+SKU005,Monitor Stand Adjustable,2023-01,1,110
+SKU005,Monitor Stand Adjustable,2023-02,2,76
+SKU005,Monitor Stand Adjustable,2023-03,3,124
+SKU005,Monitor Stand Adjustable,2023-04,4,75
+SKU005,Monitor Stand Adjustable,2023-05,5,96
+SKU005,Monitor Stand Adjustable,2023-06,6,87
+SKU005,Monitor Stand Adjustable,2023-07,7,52
+SKU005,Monitor Stand Adjustable,2023-08,8,94
+SKU005,Monitor Stand Adjustable,2023-09,9,105
+SKU005,Monitor Stand Adjustable,2023-10,10,100
+SKU005,Monitor Stand Adjustable,2023-11,11,146
+SKU005,Monitor Stand Adjustable,2023-12,12,157
+SKU005,Monitor Stand Adjustable,2024-01,1,93
+SKU005,Monitor Stand Adjustable,2024-02,2,100
+SKU005,Monitor Stand Adjustable,2024-03,3,121
+SKU005,Monitor Stand Adjustable,2024-04,4,81
+SKU005,Monitor Stand Adjustable,2024-05,5,109
+SKU005,Monitor Stand Adjustable,2024-06,6,88
+SKU005,Monitor Stand Adjustable,2024-07,7,86
+SKU005,Monitor Stand Adjustable,2024-08,8,105
+SKU005,Monitor Stand Adjustable,2024-09,9,94
+SKU005,Monitor Stand Adjustable,2024-10,10,78
+SKU005,Monitor Stand Adjustable,2024-11,11,109
+SKU005,Monitor Stand Adjustable,2024-12,12,183
+SKU006,Laptop Sleeve 15-inch,2023-01,1,212
+SKU006,Laptop Sleeve 15-inch,2023-02,2,151
+SKU006,Laptop Sleeve 15-inch,2023-03,3,273
+SKU006,Laptop Sleeve 15-inch,2023-04,4,227
+SKU006,Laptop Sleeve 15-inch,2023-05,5,348
+SKU006,Laptop Sleeve 15-inch,2023-06,6,229
+SKU006,Laptop Sleeve 15-inch,2023-07,7,188
+SKU006,Laptop Sleeve 15-inch,2023-08,8,263
+SKU006,Laptop Sleeve 15-inch,2023-09,9,248
+SKU006,Laptop Sleeve 15-inch,2023-10,10,216
+SKU006,Laptop Sleeve 15-inch,2023-11,11,374
+SKU006,Laptop Sleeve 15-inch,2023-12,12,341
+SKU006,Laptop Sleeve 15-inch,2024-01,1,231
+SKU006,Laptop Sleeve 15-inch,2024-02,2,230
+SKU006,Laptop Sleeve 15-inch,2024-03,3,237
+SKU006,Laptop Sleeve 15-inch,2024-04,4,262
+SKU006,Laptop Sleeve 15-inch,2024-05,5,234
+SKU006,Laptop Sleeve 15-inch,2024-06,6,222
+SKU006,Laptop Sleeve 15-inch,2024-07,7,197
+SKU006,Laptop Sleeve 15-inch,2024-08,8,282
+SKU006,Laptop Sleeve 15-inch,2024-09,9,237
+SKU006,Laptop Sleeve 15-inch,2024-10,10,243
+SKU006,Laptop Sleeve 15-inch,2024-11,11,275
+SKU006,Laptop Sleeve 15-inch,2024-12,12,370
+SKU007,HDMI Cable 2m,2023-01,1,620
+SKU007,HDMI Cable 2m,2023-02,2,440
+SKU007,HDMI Cable 2m,2023-03,3,424
+SKU007,HDMI Cable 2m,2023-04,4,604
+SKU007,HDMI Cable 2m,2023-05,5,740
+SKU007,HDMI Cable 2m,2023-06,6,400
+SKU007,HDMI Cable 2m,2023-07,7,411
+SKU007,HDMI Cable 2m,2023-08,8,705
+SKU007,HDMI Cable 2m,2023-09,9,591
+SKU007,HDMI Cable 2m,2023-10,10,616
+SKU007,HDMI Cable 2m,2023-11,11,789
+SKU007,HDMI Cable 2m,2023-12,12,899
+SKU007,HDMI Cable 2m,2024-01,1,432
+SKU007,HDMI Cable 2m,2024-02,2,397
+SKU007,HDMI Cable 2m,2024-03,3,549
+SKU007,HDMI Cable 2m,2024-04,4,597
+SKU007,HDMI Cable 2m,2024-05,5,537
+SKU007,HDMI Cable 2m,2024-06,6,459
+SKU007,HDMI Cable 2m,2024-07,7,533
+SKU007,HDMI Cable 2m,2024-08,8,655
+SKU007,HDMI Cable 2m,2024-09,9,659
+SKU007,HDMI Cable 2m,2024-10,10,551
+SKU007,HDMI Cable 2m,2024-11,11,685
+SKU007,HDMI Cable 2m,2024-12,12,780
+SKU008,Webcam HD 1080p,2023-01,1,147
+SKU008,Webcam HD 1080p,2023-02,2,92
+SKU008,Webcam HD 1080p,2023-03,3,156
+SKU008,Webcam HD 1080p,2023-04,4,126
+SKU008,Webcam HD 1080p,2023-05,5,144
+SKU008,Webcam HD 1080p,2023-06,6,121
+SKU008,Webcam HD 1080p,2023-07,7,108
+SKU008,Webcam HD 1080p,2023-08,8,128
+SKU008,Webcam HD 1080p,2023-09,9,164
+SKU008,Webcam HD 1080p,2023-10,10,124
+SKU008,Webcam HD 1080p,2023-11,11,178
+SKU008,Webcam HD 1080p,2023-12,12,209
+SKU008,Webcam HD 1080p,2024-01,1,102
+SKU008,Webcam HD 1080p,2024-02,2,80
+SKU008,Webcam HD 1080p,2024-03,3,66
+SKU008,Webcam HD 1080p,2024-04,4,149
+SKU008,Webcam HD 1080p,2024-05,5,140
+SKU008,Webcam HD 1080p,2024-06,6,84
+SKU008,Webcam HD 1080p,2024-07,7,131
+SKU008,Webcam HD 1080p,2024-08,8,119
+SKU008,Webcam HD 1080p,2024-09,9,107
+SKU008,Webcam HD 1080p,2024-10,10,127
+SKU008,Webcam HD 1080p,2024-11,11,132
+SKU008,Webcam HD 1080p,2024-12,12,203
+SKU009,External SSD 1TB,2023-01,1,60
+SKU009,External SSD 1TB,2023-02,2,37
+SKU009,External SSD 1TB,2023-03,3,51
+SKU009,External SSD 1TB,2023-04,4,58
+SKU009,External SSD 1TB,2023-05,5,88
+SKU009,External SSD 1TB,2023-06,6,53
+SKU009,External SSD 1TB,2023-07,7,99
+SKU009,External SSD 1TB,2023-08,8,72
+SKU009,External SSD 1TB,2023-09,9,82
+SKU009,External SSD 1TB,2023-10,10,93
+SKU009,External SSD 1TB,2023-11,11,107
+SKU009,External SSD 1TB,2023-12,12,131
+SKU009,External SSD 1TB,2024-01,1,66
+SKU009,External SSD 1TB,2024-02,2,72
+SKU009,External SSD 1TB,2024-03,3,75
+SKU009,External SSD 1TB,2024-04,4,86
+SKU009,External SSD 1TB,2024-05,5,79
+SKU009,External SSD 1TB,2024-06,6,95
+SKU009,External SSD 1TB,2024-07,7,52
+SKU009,External SSD 1TB,2024-08,8,103
+SKU009,External SSD 1TB,2024-09,9,48
+SKU009,External SSD 1TB,2024-10,10,85
+SKU009,External SSD 1TB,2024-11,11,107
+SKU009,External SSD 1TB,2024-12,12,159
+SKU010,Desk Lamp LED,2023-01,1,120
+SKU010,Desk Lamp LED,2023-02,2,77
+SKU010,Desk Lamp LED,2023-03,3,146
+SKU010,Desk Lamp LED,2023-04,4,128
+SKU010,Desk Lamp LED,2023-05,5,148
+SKU010,Desk Lamp LED,2023-06,6,117
+SKU010,Desk Lamp LED,2023-07,7,143
+SKU010,Desk Lamp LED,2023-08,8,147
+SKU010,Desk Lamp LED,2023-09,9,164
+SKU010,Desk Lamp LED,2023-10,10,162
+SKU010,Desk Lamp LED,2023-11,11,207
+SKU010,Desk Lamp LED,2023-12,12,244
+SKU010,Desk Lamp LED,2024-01,1,132
+SKU010,Desk Lamp LED,2024-02,2,100
+SKU010,Desk Lamp LED,2024-03,3,133
+SKU010,Desk Lamp LED,2024-04,4,196
+SKU010,Desk Lamp LED,2024-05,5,130
+SKU010,Desk Lamp LED,2024-06,6,77
+SKU010,Desk Lamp LED,2024-07,7,112
+SKU010,Desk Lamp LED,2024-08,8,202
+SKU010,Desk Lamp LED,2024-09,9,119
+SKU010,Desk Lamp LED,2024-10,10,137
+SKU010,Desk Lamp LED,2024-11,11,156
+SKU010,Desk Lamp LED,2024-12,12,298
+SKU011,Portable Power Bank,2023-01,1,250
+SKU011,Portable Power Bank,2023-02,2,170
+SKU011,Portable Power Bank,2023-03,3,198
+SKU011,Portable Power Bank,2023-04,4,266
+SKU011,Portable Power Bank,2023-05,5,243
+SKU011,Portable Power Bank,2023-06,6,157
+SKU011,Portable Power Bank,2023-07,7,191
+SKU011,Portable Power Bank,2023-08,8,232
+SKU011,Portable Power Bank,2023-09,9,289
+SKU011,Portable Power Bank,2023-10,10,242
+SKU011,Portable Power Bank,2023-11,11,254
+SKU011,Portable Power Bank,2023-12,12,534
+SKU011,Portable Power Bank,2024-01,1,244
+SKU011,Portable Power Bank,2024-02,2,199
+SKU011,Portable Power Bank,2024-03,3,183
+SKU011,Portable Power Bank,2024-04,4,213
+SKU011,Portable Power Bank,2024-05,5,247
+SKU011,Portable Power Bank,2024-06,6,245
+SKU011,Portable Power Bank,2024-07,7,155
+SKU011,Portable Power Bank,2024-08,8,176
+SKU011,Portable Power Bank,2024-09,9,166
+SKU011,Portable Power Bank,2024-10,10,223
+SKU011,Portable Power Bank,2024-11,11,276
+SKU011,Portable Power Bank,2024-12,12,467
+SKU012,Screen Cleaning Kit,2023-01,1,477
+SKU012,Screen Cleaning Kit,2023-02,2,289
+SKU012,Screen Cleaning Kit,2023-03,3,397
+SKU012,Screen Cleaning Kit,2023-04,4,521
+SKU012,Screen Cleaning Kit,2023-05,5,464
+SKU012,Screen Cleaning Kit,2023-06,6,345
+SKU012,Screen Cleaning Kit,2023-07,7,366
+SKU012,Screen Cleaning Kit,2023-08,8,379
+SKU012,Screen Cleaning Kit,2023-09,9,365
+SKU012,Screen Cleaning Kit,2023-10,10,444
+SKU012,Screen Cleaning Kit,2023-11,11,552
+SKU012,Screen Cleaning Kit,2023-12,12,750
+SKU012,Screen Cleaning Kit,2024-01,1,383
+SKU012,Screen Cleaning Kit,2024-02,2,254
+SKU012,Screen Cleaning Kit,2024-03,3,479
+SKU012,Screen Cleaning Kit,2024-04,4,441
+SKU012,Screen Cleaning Kit,2024-05,5,464
+SKU012,Screen Cleaning Kit,2024-06,6,352
+SKU012,Screen Cleaning Kit,2024-07,7,394
+SKU012,Screen Cleaning Kit,2024-08,8,458
+SKU012,Screen Cleaning Kit,2024-09,9,302
+SKU012,Screen Cleaning Kit,2024-10,10,451
+SKU012,Screen Cleaning Kit,2024-11,11,369
+SKU012,Screen Cleaning Kit,2024-12,12,952
+SKU013,Cable Management Box,2023-01,1,169
+SKU013,Cable Management Box,2023-02,2,132
+SKU013,Cable Management Box,2023-03,3,172
+SKU013,Cable Management Box,2023-04,4,139
+SKU013,Cable Management Box,2023-05,5,205
+SKU013,Cable Management Box,2023-06,6,158
+SKU013,Cable Management Box,2023-07,7,213
+SKU013,Cable Management Box,2023-08,8,224
+SKU013,Cable Management Box,2023-09,9,224
+SKU013,Cable Management Box,2023-10,10,265
+SKU013,Cable Management Box,2023-11,11,293
+SKU013,Cable Management Box,2023-12,12,354
+SKU013,Cable Management Box,2024-01,1,178
+SKU013,Cable Management Box,2024-02,2,161
+SKU013,Cable Management Box,2024-03,3,156
+SKU013,Cable Management Box,2024-04,4,212
+SKU013,Cable Management Box,2024-05,5,195
+SKU013,Cable Management Box,2024-06,6,157
+SKU013,Cable Management Box,2024-07,7,137
+SKU013,Cable Management Box,2024-08,8,229
+SKU013,Cable Management Box,2024-09,9,176
+SKU013,Cable Management Box,2024-10,10,177
+SKU013,Cable Management Box,2024-11,11,304
+SKU013,Cable Management Box,2024-12,12,419
+SKU014,Mechanical Keyboard,2023-01,1,42
+SKU014,Mechanical Keyboard,2023-02,2,41
+SKU014,Mechanical Keyboard,2023-03,3,74
+SKU014,Mechanical Keyboard,2023-04,4,29
+SKU014,Mechanical Keyboard,2023-05,5,88
+SKU014,Mechanical Keyboard,2023-06,6,51
+SKU014,Mechanical Keyboard,2023-07,7,87
+SKU014,Mechanical Keyboard,2023-08,8,85
+SKU014,Mechanical Keyboard,2023-09,9,54
+SKU014,Mechanical Keyboard,2023-10,10,49
+SKU014,Mechanical Keyboard,2023-11,11,76
+SKU014,Mechanical Keyboard,2023-12,12,100
+SKU014,Mechanical Keyboard,2024-01,1,33
+SKU014,Mechanical Keyboard,2024-02,2,44
+SKU014,Mechanical Keyboard,2024-03,3,45
+SKU014,Mechanical Keyboard,2024-04,4,47
+SKU014,Mechanical Keyboard,2024-05,5,57
+SKU014,Mechanical Keyboard,2024-06,6,70
+SKU014,Mechanical Keyboard,2024-07,7,49
+SKU014,Mechanical Keyboard,2024-08,8,50
+SKU014,Mechanical Keyboard,2024-09,9,86
+SKU014,Mechanical Keyboard,2024-10,10,73
+SKU014,Mechanical Keyboard,2024-11,11,70
+SKU014,Mechanical Keyboard,2024-12,12,124
+SKU015,Gaming Headset,2023-01,1,104
+SKU015,Gaming Headset,2023-02,2,79
+SKU015,Gaming Headset,2023-03,3,91
+SKU015,Gaming Headset,2023-04,4,102
+SKU015,Gaming Headset,2023-05,5,105
+SKU015,Gaming Headset,2023-06,6,97
+SKU015,Gaming Headset,2023-07,7,97
+SKU015,Gaming Headset,2023-08,8,98
+SKU015,Gaming Headset,2023-09,9,125
+SKU015,Gaming Headset,2023-10,10,105
+SKU015,Gaming Headset,2023-11,11,153
+SKU015,Gaming Headset,2023-12,12,204
+SKU015,Gaming Headset,2024-01,1,69
+SKU015,Gaming Headset,2024-02,2,87
+SKU015,Gaming Headset,2024-03,3,77
+SKU015,Gaming Headset,2024-04,4,84
+SKU015,Gaming Headset,2024-05,5,112
+SKU015,Gaming Headset,2024-06,6,103
+SKU015,Gaming Headset,2024-07,7,81
+SKU015,Gaming Headset,2024-08,8,149
+SKU015,Gaming Headset,2024-09,9,99
+SKU015,Gaming Headset,2024-10,10,93
+SKU015,Gaming Headset,2024-11,11,132
+SKU015,Gaming Headset,2024-12,12,192
+SKU016,Smart Surge Protector,2023-01,1,138
+SKU016,Smart Surge Protector,2023-02,2,121
+SKU016,Smart Surge Protector,2023-03,3,163
+SKU016,Smart Surge Protector,2023-04,4,161
+SKU016,Smart Surge Protector,2023-05,5,206
+SKU016,Smart Surge Protector,2023-06,6,146
+SKU016,Smart Surge Protector,2023-07,7,135
+SKU016,Smart Surge Protector,2023-08,8,155
+SKU016,Smart Surge Protector,2023-09,9,164
+SKU016,Smart Surge Protector,2023-10,10,169
+SKU016,Smart Surge Protector,2023-11,11,272
+SKU016,Smart Surge Protector,2023-12,12,302
+SKU016,Smart Surge Protector,2024-01,1,211
+SKU016,Smart Surge Protector,2024-02,2,142
+SKU016,Smart Surge Protector,2024-03,3,167
+SKU016,Smart Surge Protector,2024-04,4,160
+SKU016,Smart Surge Protector,2024-05,5,134
+SKU016,Smart Surge Protector,2024-06,6,130
+SKU016,Smart Surge Protector,2024-07,7,79
+SKU016,Smart Surge Protector,2024-08,8,189
+SKU016,Smart Surge Protector,2024-09,9,155
+SKU016,Smart Surge Protector,2024-10,10,170
+SKU016,Smart Surge Protector,2024-11,11,161
+SKU016,Smart Surge Protector,2024-12,12,297
+SKU017,Desk Organizer Set,2023-01,1,116
+SKU017,Desk Organizer Set,2023-02,2,80
+SKU017,Desk Organizer Set,2023-03,3,164
+SKU017,Desk Organizer Set,2023-04,4,129
+SKU017,Desk Organizer Set,2023-05,5,174
+SKU017,Desk Organizer Set,2023-06,6,124
+SKU017,Desk Organizer Set,2023-07,7,120
+SKU017,Desk Organizer Set,2023-08,8,131
+SKU017,Desk Organizer Set,2023-09,9,137
+SKU017,Desk Organizer Set,2023-10,10,184
+SKU017,Desk Organizer Set,2023-11,11,146
+SKU017,Desk Organizer Set,2023-12,12,181
+SKU017,Desk Organizer Set,2024-01,1,93
+SKU017,Desk Organizer Set,2024-02,2,111
+SKU017,Desk Organizer Set,2024-03,3,168
+SKU017,Desk Organizer Set,2024-04,4,115
+SKU017,Desk Organizer Set,2024-05,5,91
+SKU017,Desk Organizer Set,2024-06,6,89
+SKU017,Desk Organizer Set,2024-07,7,117
+SKU017,Desk Organizer Set,2024-08,8,133
+SKU017,Desk Organizer Set,2024-09,9,88
+SKU017,Desk Organizer Set,2024-10,10,122
+SKU017,Desk Organizer Set,2024-11,11,150
+SKU017,Desk Organizer Set,2024-12,12,220
+SKU018,Laptop Stand Aluminum,2023-01,1,86
+SKU018,Laptop Stand Aluminum,2023-02,2,53
+SKU018,Laptop Stand Aluminum,2023-03,3,83
+SKU018,Laptop Stand Aluminum,2023-04,4,73
+SKU018,Laptop Stand Aluminum,2023-05,5,133
+SKU018,Laptop Stand Aluminum,2023-06,6,63
+SKU018,Laptop Stand Aluminum,2023-07,7,87
+SKU018,Laptop Stand Aluminum,2023-08,8,92
+SKU018,Laptop Stand Aluminum,2023-09,9,100
+SKU018,Laptop Stand Aluminum,2023-10,10,74
+SKU018,Laptop Stand Aluminum,2023-11,11,97
+SKU018,Laptop Stand Aluminum,2023-12,12,152
+SKU018,Laptop Stand Aluminum,2024-01,1,81
+SKU018,Laptop Stand Aluminum,2024-02,2,61
+SKU018,Laptop Stand Aluminum,2024-03,3,83
+SKU018,Laptop Stand Aluminum,2024-04,4,100
+SKU018,Laptop Stand Aluminum,2024-05,5,82
+SKU018,Laptop Stand Aluminum,2024-06,6,100
+SKU018,Laptop Stand Aluminum,2024-07,7,109
+SKU018,Laptop Stand Aluminum,2024-08,8,124
+SKU018,Laptop Stand Aluminum,2024-09,9,63
+SKU018,Laptop Stand Aluminum,2024-10,10,106
+SKU018,Laptop Stand Aluminum,2024-11,11,114
+SKU018,Laptop Stand Aluminum,2024-12,12,171
+SKU019,Wireless Mouse Compact,2023-01,1,293
+SKU019,Wireless Mouse Compact,2023-02,2,214
+SKU019,Wireless Mouse Compact,2023-03,3,266
+SKU019,Wireless Mouse Compact,2023-04,4,186
+SKU019,Wireless Mouse Compact,2023-05,5,336
+SKU019,Wireless Mouse Compact,2023-06,6,269
+SKU019,Wireless Mouse Compact,2023-07,7,261
+SKU019,Wireless Mouse Compact,2023-08,8,260
+SKU019,Wireless Mouse Compact,2023-09,9,337
+SKU019,Wireless Mouse Compact,2023-10,10,200
+SKU019,Wireless Mouse Compact,2023-11,11,459
+SKU019,Wireless Mouse Compact,2023-12,12,446
+SKU019,Wireless Mouse Compact,2024-01,1,217
+SKU019,Wireless Mouse Compact,2024-02,2,128
+SKU019,Wireless Mouse Compact,2024-03,3,214
+SKU019,Wireless Mouse Compact,2024-04,4,277
+SKU019,Wireless Mouse Compact,2024-05,5,276
+SKU019,Wireless Mouse Compact,2024-06,6,269
+SKU019,Wireless Mouse Compact,2024-07,7,247
+SKU019,Wireless Mouse Compact,2024-08,8,269
+SKU019,Wireless Mouse Compact,2024-09,9,302
+SKU019,Wireless Mouse Compact,2024-10,10,245
+SKU019,Wireless Mouse Compact,2024-11,11,344
+SKU019,Wireless Mouse Compact,2024-12,12,553
+SKU020,Type-C to HDMI Adapter,2023-01,1,327
+SKU020,Type-C to HDMI Adapter,2023-02,2,202
+SKU020,Type-C to HDMI Adapter,2023-03,3,301
+SKU020,Type-C to HDMI Adapter,2023-04,4,336
+SKU020,Type-C to HDMI Adapter,2023-05,5,349
+SKU020,Type-C to HDMI Adapter,2023-06,6,261
+SKU020,Type-C to HDMI Adapter,2023-07,7,376
+SKU020,Type-C to HDMI Adapter,2023-08,8,288
+SKU020,Type-C to HDMI Adapter,2023-09,9,332
+SKU020,Type-C to HDMI Adapter,2023-10,10,471
+SKU020,Type-C to HDMI Adapter,2023-11,11,565
+SKU020,Type-C to HDMI Adapter,2023-12,12,667
+SKU020,Type-C to HDMI Adapter,2024-01,1,299
+SKU020,Type-C to HDMI Adapter,2024-02,2,247
+SKU020,Type-C to HDMI Adapter,2024-03,3,284
+SKU020,Type-C to HDMI Adapter,2024-04,4,287
+SKU020,Type-C to HDMI Adapter,2024-05,5,242
+SKU020,Type-C to HDMI Adapter,2024-06,6,356
+SKU020,Type-C to HDMI Adapter,2024-07,7,256
+SKU020,Type-C to HDMI Adapter,2024-08,8,379
+SKU020,Type-C to HDMI Adapter,2024-09,9,399
+SKU020,Type-C to HDMI Adapter,2024-10,10,286
+SKU020,Type-C to HDMI Adapter,2024-11,11,352
+SKU020,Type-C to HDMI Adapter,2024-12,12,679

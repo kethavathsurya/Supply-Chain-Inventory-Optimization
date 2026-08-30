@@ -1,0 +1,21 @@
+sku_id,product_name,category,avg_daily_demand,demand_std,avg_lt,std_lt,avg_units_on_hand,stockout_rate,inv_turnover,health_status,lead_time_demand,safety_stock,reorder_point,reorder_needed,abc_class,recommendation,priority
+SKU001,Bluetooth Headphones Pro,Audio,11.674528301886792,4.8448956605248,7.1,2.416125480529175,149.66666666666666,26.0,16.54,Stockout Risk,83.0,21.0,104.0,False,A,URGENT: Raise safety stock + review reorder point,HIGH
+SKU002,USB-C Charging Hub,Accessories,17.159192825112108,6.6683382882679165,13.2,5.943594517585607,361.03125,0.0,10.6,Healthy,227.0,40.0,267.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU003,Wireless Keyboard Elite,Input Devices,9.232018561484919,4.056232111108725,11.4,3.776311204838588,148.79166666666666,0.0,13.37,Healthy,105.0,23.0,128.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU004,Ergonomic Mouse,Input Devices,20.9082774049217,8.332124790727459,6.4,1.142481141154959,515.0104166666666,0.0,9.07,Healthy,134.0,35.0,169.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU005,Monitor Stand Adjustable,Furniture,5.598639455782313,3.2128856979900156,22.8,8.664962720483478,439.46875,0.0,2.81,Overstocked,128.0,25.0,153.0,False,C,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU006,Laptop Sleeve 15-inch,Accessories,14.295774647887324,6.348827106938953,4.3,1.3165611772087666,623.8333333333334,0.0,4.88,Healthy,61.0,22.0,83.0,False,B,MONITOR: Monthly review sufficient,LOW
+SKU007,HDMI Cable 2m,Cables,33.269503546099294,11.461792763562128,4.8,1.2090925365350504,1264.65625,0.0,5.56,Healthy,160.0,41.0,201.0,False,B,MONITOR: Monthly review sufficient,LOW
+SKU008,Webcam HD 1080p,Video,7.329439252336448,3.6170779754672435,11.5,4.183041417179073,76.625,25.0,20.47,Stockout Risk,84.0,20.0,104.0,True,A,URGENT: Raise safety stock + review reorder point,HIGH
+SKU009,External SSD 1TB,Storage,4.846534653465347,3.139631068602666,14.7,5.322599492679975,56.958333333333336,26.0,17.19,Stockout Risk,71.0,20.0,91.0,True,A,URGENT: Raise safety stock + review reorder point,HIGH
+SKU010,Desk Lamp LED,Lighting,8.22654462242563,4.042938141104543,24.3,7.914122398177408,575.75,0.0,3.12,Overstocked,200.0,33.0,233.0,False,C,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU011,Portable Power Bank,Power,13.791469194312796,6.091473985705446,6.2,0.7320844981409595,272.6041666666667,0.0,10.67,Healthy,86.0,25.0,111.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU012,Screen Cleaning Kit,Accessories,24.422018348623855,9.933149958639106,5.3,3.0386400466875534,980.96875,0.0,5.43,Healthy,129.0,38.0,167.0,False,B,MONITOR: Monthly review sufficient,LOW
+SKU013,Cable Management Box,Accessories,11.295302013422818,4.10649167094747,4.2,0.688247201611685,915.0416666666666,0.0,2.76,Overstocked,47.0,14.0,61.0,False,B,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU014,Mechanical Keyboard,Input Devices,3.8484848484848486,2.1763452646954375,13.6,4.864503951361378,100.53125,35.4,7.58,Stockout Risk,52.0,13.0,65.0,False,A,URGENT: Raise safety stock + review reorder point,HIGH
+SKU015,Gaming Headset,Audio,6.371980676328502,2.948597144933904,6.8,3.286335345030997,123.19791666666667,0.0,10.71,Healthy,43.0,13.0,56.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU016,Smart Surge Protector,Power,9.212053571428571,3.743108480634088,9.7,4.113186192429753,251.38541666666666,0.0,8.21,Healthy,89.0,19.0,108.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU017,Desk Organizer Set,Furniture,7.471830985915493,3.701243661203939,25.3,9.308174110058207,606.6666666666666,0.0,2.62,Overstocked,189.0,31.0,220.0,False,C,ACTION: Hold purchases + run promotional demand review,MEDIUM
+SKU018,Laptop Stand Aluminum,Furniture,5.646913580246913,3.1191315757863753,11.3,3.4661629670697423,175.85416666666666,0.0,6.5,Healthy,64.0,17.0,81.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU019,Wireless Mouse Compact,Input Devices,15.468468468468469,6.995735327559919,4.4,0.760885910252682,348.2708333333333,0.0,9.86,Healthy,68.0,24.0,92.0,False,A,MONITOR: Monthly review sufficient,LOW
+SKU020,Type-C to HDMI Adapter,Cables,19.725173210161664,8.771573353844408,17.3,8.154355063002008,695.3125,0.0,6.14,Healthy,341.0,60.0,401.0,False,A,MONITOR: Monthly review sufficient,LOW
